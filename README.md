@@ -100,6 +100,14 @@ Esses materiais compõem um **mini-guia prático**, útil tanto para iniciantes 
 
 ---
 
+## 🔗 Acesso ao NotebookLM
+
+O caderno temático desenvolvido no **NotebookLM**, contendo as fontes utilizadas, perguntas estratégicas, prompts testados, resumos e referências automáticas, pode ser acessado pelo link abaixo:
+
+👉 https://notebooklm.google.com/notebook/fa3cf049-8e7f-4f7e-96fb-90c5380bf5ce
+
+---
+
 ## 🚀 Conclusão
 O projeto demonstra como o uso do NotebookLM pode potencializar a aprendizagem em temas técnicos, permitindo transformar fontes diversas em conhecimento estruturado, crítico e aplicável ao mercado de trabalho.
 
