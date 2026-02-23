@@ -1,4 +1,4 @@
-# 📘 Mini-Guia de Estudo: Analista de SOC com NotebookLM
+# Mini-Guia de Estudo: Analista de SOC com NotebookLM
 
 ## 📌 Descrição do Projeto
 Este repositório documenta o desenvolvimento do desafio **“Acelere sua Aprendizagem com IA: Explore o Poder do NotebookLM”**, da plataforma DIO.
